@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Reports
+reports/report.json
+venv/
+__pycache__/
+reports/
